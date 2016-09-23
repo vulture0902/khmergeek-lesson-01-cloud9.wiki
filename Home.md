@@ -8,5 +8,4 @@ text2
 
 # title3
 
-<div> test </div>
 
